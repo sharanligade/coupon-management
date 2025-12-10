@@ -1,0 +1,19 @@
+{
+  "name": "coupon-management",
+  "version": "1.0.0",
+  "description": "Simple coupon management service for an e-commerce use case",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
